@@ -1,0 +1,4 @@
+{"timestamp":"2025-08-13T17:46:00.211669","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-13T17:46:00.213303","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/orchestrator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-13T17:46:00.235753","level":"error","event":"Task not found in DAG during start up","dag_id":"weather-api-orchestrator","task_id":"example","bundle":"BundleInfo(name='dags-folder', version=None)","path":"orchestrator.py","logger":"task"}
+{"timestamp":"2025-08-13T17:46:00.249779Z","level":"warning","event":"Process exited abnormally","exit_code":1,"logger":"task"}

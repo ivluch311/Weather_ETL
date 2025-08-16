@@ -1,0 +1,10 @@
+{"timestamp":"2025-08-16T11:16:03.949576","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-16T11:16:03.950706","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/orchestrator2.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-16T11:16:04.135940","level":"warning","event":"Using Connection.get_connection_from_secrets from `airflow.models` is deprecated.Please use `from airflow.sdk import Connection` instead","category":"DeprecationWarning","filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/connection.py","lineno":471,"logger":"py.warnings"}
+{"timestamp":"2025-08-16T11:16:04.150843","level":"info","event":"Connection Retrieved 'postgresql_db_connection'","logger":"airflow.hooks.base"}
+{"timestamp":"2025-08-16T11:16:04.166148","level":"info","event":"Creating tables...","logger":"root"}
+{"timestamp":"2025-08-16T11:16:04.168563","level":"info","event":"Tables created.","logger":"root"}
+{"timestamp":"2025-08-16T11:16:04.168765","level":"info","event":"Inserting data...","logger":"root"}
+{"timestamp":"2025-08-16T11:16:04.174028","level":"info","event":"Data inserted.","logger":"root"}
+{"timestamp":"2025-08-16T11:16:04.174526","level":"info","event":"Connection closed.","logger":"root"}
+{"timestamp":"2025-08-16T11:16:04.174844","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

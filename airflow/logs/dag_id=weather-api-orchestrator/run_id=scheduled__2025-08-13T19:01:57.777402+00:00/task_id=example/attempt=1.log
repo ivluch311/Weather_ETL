@@ -1,0 +1,11 @@
+{"timestamp":"2025-08-13T19:01:59.436579","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-13T19:01:59.439688","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/orchestrator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-13T19:01:59.537032Z","level":"info","event":"Fetching data...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-13T19:02:00.623015Z","level":"info","event":"OK","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-13T19:02:00.656418Z","level":"info","event":"Connecting...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-13T19:02:00.695135Z","level":"info","event":"Creating table...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-13T19:02:00.703266Z","level":"info","event":"Tables was created.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-13T19:02:00.703797Z","level":"info","event":"Inserting data...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-13T19:02:00.718170Z","level":"info","event":"Data created.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-13T19:02:00.718763Z","level":"info","event":"Connection closed.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-13T19:02:00.718870","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

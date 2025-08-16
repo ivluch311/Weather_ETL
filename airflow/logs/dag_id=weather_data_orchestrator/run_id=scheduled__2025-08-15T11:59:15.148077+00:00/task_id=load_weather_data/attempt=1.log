@@ -1,0 +1,9 @@
+{"timestamp":"2025-08-15T11:59:15.905786","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-15T11:59:15.907259","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/orchestrator2.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-15T11:59:16.072624Z","level":"info","event":"Connecting...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T11:59:16.118358Z","level":"info","event":"Creating table...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T11:59:16.120226Z","level":"info","event":"Tables was created.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T11:59:16.120518Z","level":"info","event":"Inserting data...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T11:59:16.120759Z","level":"info","event":"Error: 'NoneType' object is not subscriptable","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T11:59:16.120902Z","level":"info","event":"Connection closed.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T11:59:16.120723","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

@@ -1,0 +1,6 @@
+{"timestamp":"2025-08-13T19:01:55.182791","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-13T19:01:55.189043","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/orchestrator.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-13T19:01:55.628650Z","level":"info","event":"Fetching data...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-13T19:01:57.022460Z","level":"info","event":"Error: 429 Client Error: Too Many Requests for url: http://api.weatherstack.com/current?access_key=051111e70f740e36bc988840a8cf5be2&query=Moscow","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-13T19:01:57.022810Z","level":"info","event":"Error: 429 Client Error: Too Many Requests for url: http://api.weatherstack.com/current?access_key=051111e70f740e36bc988840a8cf5be2&query=Moscow","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-13T19:01:57.023097","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

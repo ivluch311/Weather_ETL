@@ -1,0 +1,16 @@
+{"timestamp":"2025-08-16T11:47:35.794887","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-16T11:47:35.795623","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/orchestrator2.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-16T11:47:35.888476","level":"info","event":"Connecting...","logger":"root"}
+{"timestamp":"2025-08-16T11:47:35.890293","level":"warning","event":"Using Connection.get_connection_from_secrets from `airflow.models` is deprecated.Please use `from airflow.sdk import Connection` instead","category":"DeprecationWarning","filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/connection.py","lineno":471,"logger":"py.warnings"}
+{"timestamp":"2025-08-16T11:47:35.905672","level":"info","event":"Connection Retrieved 'postgresql_db_connection'","logger":"airflow.hooks.base"}
+{"timestamp":"2025-08-16T11:47:35.920714","level":"info","event":"<connection object at 0x7a06e4616c00; dsn: 'user=ivluch password=xxx dbname=db host=db port=5432', closed: 0>","logger":"root"}
+{"timestamp":"2025-08-16T11:47:35.920895","level":"info","event":"Creating tables...","logger":"root"}
+{"timestamp":"2025-08-16T11:47:35.921998","level":"info","event":"dev.CITIES Created.","logger":"root"}
+{"timestamp":"2025-08-16T11:47:35.922562","level":"info","event":"dev.WEATHER_DATA Created.","logger":"root"}
+{"timestamp":"2025-08-16T11:47:35.923068","level":"info","event":"Tables created.","logger":"root"}
+{"timestamp":"2025-08-16T11:47:35.923294","level":"info","event":"Inserting data...","logger":"root"}
+{"timestamp":"2025-08-16T11:47:35.925778","level":"info","event":"WEATHER_DATA Created.","logger":"root"}
+{"timestamp":"2025-08-16T11:47:35.928215","level":"info","event":"Data inserted.","logger":"root"}
+{"timestamp":"2025-08-16T11:47:35.928529","level":"info","event":"<connection object at 0x7a06e4616c00; dsn: 'user=ivluch password=xxx dbname=db host=db port=5432', closed: 1>","logger":"root"}
+{"timestamp":"2025-08-16T11:47:35.928679","level":"info","event":"Connection closed.","logger":"root"}
+{"timestamp":"2025-08-16T11:47:35.928860","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

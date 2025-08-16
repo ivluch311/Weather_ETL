@@ -1,0 +1,16 @@
+{"timestamp":"2025-08-15T12:23:13.689267","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-15T12:23:13.692342","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/orchestrator2.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-15T12:23:13.968354Z","level":"info","event":"Connecting...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:13.998144Z","level":"info","event":"Creating table...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.004144Z","level":"info","event":"Tables was created.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.005043Z","level":"info","event":"Inserting data...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.024801Z","level":"info","event":"Error: column \"inserted_at\" of relation \"weather_data\" does not exist","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.025086Z","level":"info","event":"LINE 8:             INSERTED_AT)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.025227Z","level":"info","event":"                    ^","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.025348Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.025463Z","level":"info","event":"Error: column \"inserted_at\" of relation \"weather_data\" does not exist","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.025578Z","level":"info","event":"LINE 8:             INSERTED_AT)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.025748Z","level":"info","event":"                    ^","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.025888Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.026070Z","level":"info","event":"Connection closed.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-15T12:23:14.017787","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

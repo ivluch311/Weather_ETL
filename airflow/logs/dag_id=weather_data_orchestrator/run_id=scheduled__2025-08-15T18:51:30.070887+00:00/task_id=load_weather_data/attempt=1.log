@@ -1,0 +1,6 @@
+{"timestamp":"2025-08-15T18:51:34.995993","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-15T18:51:34.997089","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/orchestrator2.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-15T18:51:35.091339","level":"info","event":"Connecting...","logger":"root"}
+{"timestamp":"2025-08-15T18:51:35.091701","level":"warning","event":"Using Connection.get_connection_from_secrets from `airflow.models` is deprecated.Please use `from airflow.sdk import Connection` instead","category":"DeprecationWarning","filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/connection.py","lineno":471,"logger":"py.warnings"}
+{"timestamp":"2025-08-15T18:51:35.101504","level":"info","event":"Error: The conn_id `postgresql_db_connection` isn't defined","logger":"root"}
+{"timestamp":"2025-08-15T18:51:35.101722","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
