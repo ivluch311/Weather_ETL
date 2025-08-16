@@ -1,5 +1,0 @@
-{"timestamp":"2025-08-15T18:13:07.667740","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
-{"timestamp":"2025-08-15T18:13:07.669941","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/orchestrator2.py","logger":"airflow.models.dagbag.DagBag"}
-{"timestamp":"2025-08-15T18:13:07.899661","level":"info","event":"Connecting...","logger":"root"}
-{"timestamp":"2025-08-15T18:13:07.899940","level":"info","event":"Error: 'PostgresHook' object has no attribute 'Connection'","logger":"root"}
-{"timestamp":"2025-08-15T18:13:07.900100","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
